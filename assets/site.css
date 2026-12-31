@@ -1,0 +1,40 @@
+/* 赤＝なかほど、黄＝ふとめ、青＝ふとすぎ */
+:root { --red: #c3172b; --ink: #161616; --mincho: "Shippori Mincho", "Hiragino Mincho ProN", serif; color-scheme: light; }
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.8 "Zen Kaku Gothic New", "Hiragino Sans", sans-serif; overflow-x: clip; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+li { list-style: none; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #1d3f86; outline-offset: 3px; }
+svg { display: block; }
+.w { padding-inline: max(5vw, 18px); }
+.in { max-width: 1120px; margin-inline: auto; }
+.nb { display: inline-block; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+h1, h2, h3 { font-family: var(--mincho); font-weight: 700; line-height: 1.5; }
+
+.hero .in { position: relative; padding-block: clamp(30px, 5vw, 60px) clamp(24px, 3vw, 40px); display: flex; align-items: flex-end; gap: clamp(28px, 6vw, 80px); }
+.logo { display: inline-grid; grid-template-columns: repeat(2, 1em); font: 800 clamp(54px, 9.4vw, 112px)/.94 var(--mincho); }
+h1 { font-size: clamp(27px, 4.2vw, 48px); }
+.copy p { margin-top: 6px; font: 700 clamp(16px, 1.7vw, 20px)/1.5 var(--mincho); }
+.hang { position: absolute; right: 0; top: 0; width: clamp(104px, 15vw, 176px); height: auto; }
+
+.cords li { padding-block: clamp(14px, 2vw, 24px); }
+.cords svg { width: 100%; }
+.label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 20px; margin-bottom: 8px; }
+.label h3 { font-size: clamp(24px, 3vw, 34px); }
+
+.works { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; padding-block: clamp(44px, 6vw, 80px); }
+.works h2 { font-size: 26px; margin-bottom: 8px; }
+.aside { margin-top: 16px; }
+.aside a { display: inline-block; padding-block: 4px; }
+.shop { background: var(--red); color: #fff; padding-block: clamp(40px, 6vw, 76px); }
+.shop h2 { font-size: clamp(27px, 4vw, 44px); margin-bottom: 6px; }
+.btn { display: inline-block; margin-top: 20px; padding: 11px 24px; background: #fff; color: var(--red); font-weight: 700; text-decoration: none; }
+.shop a:focus-visible { outline-color: #fff; }
+footer { padding-block: 28px; font-size: 14px; }
+
+@media (max-width: 720px) {
+	.hero .in { flex-direction: column; align-items: flex-start; gap: 22px; }
+	.works { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}
